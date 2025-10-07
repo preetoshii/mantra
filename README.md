@@ -1,74 +1,46 @@
 # Mantra App
 
-A minimal affirmation app for Android built with React Native and Expo.
+## Personalized Affirmation App for Women
 
-## Setup Instructions
+### Overview
+A web application that plays personalized affirmations for women in various life situations. The app features two voice options (Fiery and Sharp) delivering affirmations that can be customized and repeated.
 
-1. **Install Dependencies**
-   ```bash
-   npm install
-   ```
-
-2. **Install Expo CLI globally (if not already installed)**
-   ```bash
-   npm install -g expo-cli
-   ```
-
-3. **Start the development server**
-   ```bash
-   npx expo start
-   ```
-
-4. **Run on Android**
-   - Install the Expo Go app on your Android device
-   - Scan the QR code displayed in the terminal
-   
-   OR
-   
-   - Press `a` in the terminal to open in Android emulator
-
-## Building APK
-
-To create an APK file for installation:
-
-1. **Install EAS CLI**
-   ```bash
-   npm install -g eas-cli
-   ```
-
-2. **Configure EAS** (first time only)
-   ```bash
-   eas build:configure
-   ```
-
-3. **Build APK**
-   ```bash
-   eas build -p android --profile preview
-   ```
-
-   This will create an APK file that you can download and install on any Android device.
-
-## Features
-
-- 11 affirmation audio clips
-- Swipeable full-screen view
+### Features
+- Two voice options: Fiery and Sharp
+- Voice toggle to switch between voices
+- Customizable affirmation descriptions  
+- Repeat functionality (1x, 3x, 5x, 10x, 50x, or ∞)
+- Full-screen mode with swipe navigation
 - List view with all affirmations
-- Customizable repeat options (once, multiple times, infinity)
-- Editable situation descriptions
-- Background audio playback
-- Shuffle with history tracking (avoids last 7 played)
+- Personalization of affirmation contexts
+- Continuous playback with smart shuffle
+- Saves preferences to browser storage
 
-## Usage
+### Technical Stack
+- React (Create React App)
+- HTML5 Audio for playback
+- React Swipeable for gesture support
+- LocalStorage for data persistence
 
+### Setup
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Run the app: `npm start`
+4. Open http://localhost:3000 in your browser
+
+### Deployment
+This app is configured for easy deployment with Vercel, Netlify, or any static hosting service.
+
+### Usage
 - **Swipe** left/right to navigate affirmations (full-screen view)
 - **Long press** on text to edit situation descriptions
-- **Tap** "Repeat" button to change repetition settings
-- **Tap** "List" to switch to list view
-- **Tap** any item in list view to play it
-- **Tap** "Play/Pause" to control playback
+- **Click** the voice button (Fiery/Sharp) to switch voices
+- **Click** the repeat button to cycle through options (1x → 3x → 5x → 10x → 50x → ∞)
+- **Click** "List" to switch to list view
+- **Click** any item in list view to play it
+- **Click** "Play/Pause" to control playback
 
-## Notes
-
+### Notes
 - The app uses system volume controls
-- Audio continues playing when screen is off or app is backgrounded
-- Custom descriptions are saved locally on the device
+- Custom descriptions and voice preference are saved in browser storage
+- Audio files are organized by voice type in public/audio/fiery and public/audio/sharp

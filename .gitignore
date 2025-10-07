@@ -8,7 +8,6 @@ node_modules/
 
 # production
 /build
-mantra-web/build
 
 # misc
 .DS_Store
@@ -24,15 +23,3 @@ yarn-error.log*
 # IDEs
 .vscode/
 .idea/
-
-# old expo files
-.expo/
-dist/
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
-web-build/
-.metro-health-check*
