@@ -1,0 +1,14 @@
+.repeat-button {
+  padding: 8px 15px;
+  background-color: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.repeat-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}

@@ -1,0 +1,65 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  background-color: #ffffff;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.play-pause-button {
+  padding: 8px 20px;
+  margin: 0 10px;
+  background-color: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.play-pause-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.voice-toggle {
+  padding: 8px 15px;
+  margin-right: 10px;
+  background-color: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.voice-toggle:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.view-toggle {
+  padding: 8px 15px;
+  background-color: transparent;
+  border: none;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.main-content {
+  flex: 1;
+  overflow: hidden;
+}
